@@ -1,2 +1,2 @@
 # 4-State-FSM-Morse-Code-Decoder
-4-state FSM Morse code decoder prototype (dots &amp; dashes to uppercase ASCII) in Verilog; waveform &amp; Yosys synthesis verified on EDA Playground.
+- Prototype of a 4-state FSM morse code decoder (decodes dots & dashes into uppercase ASCII characters) created in verilog. waveform and synthesis diagrams were verified on EDA Playground using verilog and yosys.
